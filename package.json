@@ -11,7 +11,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "htmlparser2": "^4.1.0",
+    "htmlparser2": "^12.0.0",
     "iconv-lite": "^0.6.2"
   }
 }
